@@ -1,0 +1,113 @@
+{
+  "plans": [
+    {
+      "id": 1,
+      "name": "Starter Mining",
+      "description": "Perfect for beginners - Low risk, high returns",
+      "duration": 7,
+      "durationType": "days",
+      "type": "lifetime",
+      "icon": "⛏️",
+      "color": "blue",
+      "features": [
+        "Lifetime mining access",
+        "Weekly profit distribution",
+        "Earn in dollars + points",
+        "Low entry barrier",
+        "Perfect for beginners"
+      ],
+      "investments": [
+        {
+          "amount": 1,
+          "profit": 2,
+          "roi": 200,
+          "points": 200
+        },
+        {
+          "amount": 2,
+          "profit": 3,
+          "roi": 150,
+          "points": 300
+        },
+        {
+          "amount": 5,
+          "profit": 5,
+          "roi": 100,
+          "points": 500
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Pro Mining",
+      "description": "Best value - Higher returns with priority support",
+      "duration": 7,
+      "durationType": "days",
+      "type": "lifetime",
+      "icon": "🚀",
+      "color": "purple",
+      "popular": true,
+      "features": [
+        "Lifetime mining access",
+        "Weekly profit distribution",
+        "Higher returns",
+        "Earn in dollars + points",
+        "Priority support",
+        "Bonus rewards"
+      ],
+      "investments": [
+        {
+          "amount": 10,
+          "profit": 10,
+          "roi": 100,
+          "points": 1000
+        },
+        {
+          "amount": 15,
+          "profit": 20,
+          "roi": 133,
+          "points": 2000
+        },
+        {
+          "amount": 30,
+          "profit": 40,
+          "roi": 133,
+          "points": 4000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Elite Mining",
+      "description": "Maximum profits - VIP support and exclusive bonuses",
+      "duration": 7,
+      "durationType": "days",
+      "type": "lifetime",
+      "icon": "💎",
+      "color": "gold",
+      "features": [
+        "Lifetime mining access",
+        "Weekly profit distribution",
+        "Maximum returns",
+        "Earn in dollars + points",
+        "VIP support",
+        "Exclusive bonuses",
+        "Premium rewards"
+      ],
+      "investments": [
+        {
+          "amount": 50,
+          "profit": 60,
+          "roi": 120,
+          "points": 6000
+        },
+        {
+          "amount": 100,
+          "profit": 125,
+          "roi": 125,
+          "points": 12500
+        }
+      ]
+    }
+  ]
+}
